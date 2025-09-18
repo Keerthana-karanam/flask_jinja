@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h2>this is Home Page</h2>
+    {% if students %}
+        <ul>
+        {% for student in students %}
+            <li>{{ student }}</li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>No student found.</p>
+    {% endif %}
+{% endblock %}
